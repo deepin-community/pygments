@@ -4,7 +4,7 @@
 
     Regenerate mapping files.
 
-    :copyright: Copyright 2006-2023 by the Pygments team, see AUTHORS.
+    :copyright: Copyright 2006-2024 by the Pygments team, see AUTHORS.
     :license: BSD, see LICENSE for details.
 """
 
@@ -16,7 +16,7 @@ top_src_dir = Path(__file__).parent.parent
 pygments_package = top_src_dir / 'pygments'
 sys.path.insert(0, str(pygments_package.parent.resolve()))
 
-from pygments.util import docstring_headline
+from pygments.util import docstring_headline # noqa: E402
 
 def main():
     for key in ['lexers', 'formatters', 'styles']:

@@ -9,10 +9,10 @@ Disable the code that attempts to include these in documentation.
  1 file changed, 1 insertion(+), 1 deletion(-)
 
 diff --git a/pygments/sphinxext.py b/pygments/sphinxext.py
-index f935688..5076eb8 100644
+index a742897..565539b 100644
 --- a/pygments/sphinxext.py
 +++ b/pygments/sphinxext.py
-@@ -165,7 +165,7 @@ class PygmentsDoc(Directive):
+@@ -167,7 +167,7 @@ class PygmentsDoc(Directive):
              if isinstance(docstring, bytes):
                  docstring = docstring.decode('utf8')
  

@@ -36,8 +36,7 @@ Description: documentation for the Pygments
 Package: python3-pygments
 Architecture: all
 Multi-Arch: foreign
-Depends: python3-pkg-resources,
-         ${misc:Depends},
+Depends: ${misc:Depends},
          ${python3:Depends},
 Suggests: python-pygments-doc,
           ttf-bitstream-vera,
